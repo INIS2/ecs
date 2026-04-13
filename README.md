@@ -1,0 +1,2 @@
+# ecs
+redirection to emptycupstack
